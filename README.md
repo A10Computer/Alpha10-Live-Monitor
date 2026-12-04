@@ -6,7 +6,7 @@
 **Real-time system monitoring for Windows – one EXE, no installation.**
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)
-![Version](https://img.shields.io/badge/Version-1.4.1-0891B2)
+![Version](https://img.shields.io/badge/Version-1.4.2-0891B2)
 ![Portable](https://img.shields.io/badge/Portable-Single%20EXE-555555)
 ![Dependencies](https://img.shields.io/badge/Dependencies-none-2EA043)
 
@@ -42,11 +42,13 @@ Windows 10 oder 11. Aus dem Quellcode: `build.bat` (Python 3.10+).
 
 Alle Werte bleiben auf deinem Rechner, das Programm verbindet sich mit keinem Server. Nutzung auf eigene Gefahr – **„Prozess beenden“ ist sofort und unwiderruflich.** Details: [Readme.pdf](Readme.pdf)
 
-## Haftungsausschluss
+### 📜 Lizenz
 
-Nutzung auf eigenes Risiko. Keine Gewähr für Fehlerfreiheit oder Eignung für einen bestimmten Zweck; keine Haftung für Schäden oder Datenverluste, einschließlich durch die Prozess-Beenden-Funktion. Kein Ersatz für professionelle System- oder Sicherheitssoftware.
+**Freeware** – kostenlos für **Privatpersonen** (private Nutzung), **gemeinnützige Vereine** und **Schulen**.
+**Kommerzielle Nutzung ist nicht erlaubt** (Unternehmen, Selbstständige für ihre Arbeit, Firmengeräte) – eine kommerzielle Lizenz kann über [alpha10.de](https://alpha10.de) angefragt werden.
+Die EXE darf **unverändert und kostenlos** weitergegeben werden. Vollständiger Text: [LICENSE.txt](LICENSE.txt)
 
-
+---
 
 ## 🇬🇧 English
 
@@ -72,13 +74,18 @@ Windows 10 or 11. From source: `build.bat` (Python 3.10+).
 
 All values stay on your PC, the program connects to no server. Use at your own risk – **“Terminate process” is immediate and irreversible.** Details: [Readme.pdf](Readme.pdf)
 
+### 📜 License
+
+**Freeware** – free for **private individuals** (private use), **non-profit associations** and **schools**.
+**Commercial use is not permitted** (companies, self-employed persons for their work, business devices) – a commercial license can be requested via [alpha10.de](https://alpha10.de).
+The EXE may be passed on **unchanged and free of charge**. Full text: [LICENSE.txt](LICENSE.txt)
+
 ---
 
 <div align="center">
 
 ☕ [Spende an Entwickler · Donate to the developer](https://ko-fi.com/alpha10)
 
-Alpha10 Live Monitor · © Björn Scherf 2026 · alle Rechte vorbehalten · All rights reserved
+Alpha10 Live Monitor · © Alpha10.de · alle Rechte vorbehalten · All rights reserved · [Lizenz / License](LICENSE.txt)
 
 </div>
-
