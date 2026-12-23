@@ -10,7 +10,7 @@
 ![Portable](https://img.shields.io/badge/Portable-Single%20EXE-555555)
 ![Dependencies](https://img.shields.io/badge/Dependencies-none-2EA043)
 
-![Alpha10 Live Monitor – dark](docs/screenshot-dark.png)
+![Alpha10 Live Monitor – dark](screenshot-dark.png)
 
 **🇩🇪 [Deutsch](#-deutsch) · 🇬🇧 [English](#-english)**
 
@@ -28,7 +28,7 @@
 - 🎨 **5 Designs** (dunkel und hell) · 🌍 Deutsch & Englisch
 - ⚡ **Sparsam** – reines Python (tkinter + ctypes), keine Zusatzpakete
 
-![Alpha10 Live Monitor – light](docs/screenshot-light.png)
+![Alpha10 Live Monitor – light](screenshot-light.png)
 
 ### 🚀 Start
 
@@ -73,8 +73,7 @@ Windows 10 or 11. From source: `build.bat` (Python 3.10+).
 
 ### 🔒 Privacy · ⚖️ Disclaimer
 
-All values stay on your PC, the program connects to no server. Use at your own risk – **“Terminate process” is immediate and irreversible.** Details: [Readme.pdf](Readme.pdf)
-
+All values stay on your PC, the program connects to no server. Use at your own risk – **“Terminate process” is immediate and irreversible.** 
 ### 📜 License
 
 **Freeware** – free for **private individuals** (private use), **non-profit associations** and **schools**.
