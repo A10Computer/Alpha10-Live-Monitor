@@ -40,7 +40,7 @@ Windows 10 oder 11.
 
 ### 🔒 Datenschutz · ⚖️ Haftung
 
-Alle Werte bleiben auf deinem Rechner, das Programm verbindet sich mit keinem Server. Nutzung auf eigene Gefahr – **„Prozess beenden“ ist sofort und unwiderruflich.** Details: [Readme.pdf](Readme.pdf)
+Alle Werte bleiben auf deinem Rechner, das Programm verbindet sich mit keinem Server. Nutzung auf eigene Gefahr – **„Prozess beenden“ ist sofort und unwiderruflich.**
 
 ### 📜 Lizenz
 
