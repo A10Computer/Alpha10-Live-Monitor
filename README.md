@@ -45,8 +45,9 @@ Alle Werte bleiben auf deinem Rechner, das Programm verbindet sich mit keinem Se
 ### 📜 Lizenz
 
 **Freeware** – kostenlos für **Privatpersonen** (private Nutzung), **gemeinnützige Vereine** und **Schulen**.
-**Kommerzielle Nutzung ist nicht erlaubt** (Unternehmen, Selbstständige für ihre Arbeit, Firmengeräte) – eine kommerzielle Lizenz kann über [alpha10.de](https://alpha10.de) angefragt werden.
-Die EXE darf **unverändert und kostenlos** weitergegeben werden. Vollständiger Text: [LICENSE.txt](LICENSE.txt)
+Die EXE darf **unverändert und kostenlos** weitergegeben werden. 
+
+**Tool-Seite und DOWNLOAD:** https://alpha10.de/tools/Alpha10-Live-Monitor.php
 
 ---
 
@@ -78,14 +79,14 @@ All values stay on your PC, the program connects to no server. Use at your own r
 
 **Freeware** – free for **private individuals** (private use), **non-profit associations** and **schools**.
 **Commercial use is not permitted** (companies, self-employed persons for their work, business devices) – a commercial license can be requested via [alpha10.de](https://alpha10.de).
-The EXE may be passed on **unchanged and free of charge**. Full text: [LICENSE.txt](LICENSE.txt)
+The EXE may be passed on **unchanged and free of charge**.
+
+**Tool Website and DOWNLOAD:** https://alpha10.de/tools/Alpha10-Live-Monitor.php
 
 ---
 
 <div align="center">
 
-☕ [Spende an Entwickler · Donate to the developer](https://ko-fi.com/alpha10)
 
-Alpha10 Live Monitor · © Alpha10.de · alle Rechte vorbehalten · All rights reserved · [Lizenz / License](LICENSE.txt)
-
+Alpha10 Live Monitor · © Alpha10.de 
 </div>
