@@ -36,7 +36,7 @@
 2. Hinweis bestätigen
 3. **Details anzeigen** öffnet Prozesse, Speicher, GPU und Datenträger
 
-Windows 10 oder 11. Aus dem Quellcode: `build.bat` (Python 3.10+).
+Windows 10 oder 11. 
 
 ### 🔒 Datenschutz · ⚖️ Haftung
 
@@ -69,7 +69,7 @@ Die EXE darf **unverändert und kostenlos** weitergegeben werden.
 2. Confirm the notice
 3. **Show Details** opens processes, memory, GPU and drives
 
-Windows 10 or 11. From source: `build.bat` (Python 3.10+).
+Windows 10 or 11. 
 
 ### 🔒 Privacy · ⚖️ Disclaimer
 
